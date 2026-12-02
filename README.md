@@ -1,6 +1,6 @@
 # TuringLab Proje Demo Videosu
 
-Hocam, proje tanıtımı ve canlı simülasyon adımlarını içeren videosuna aşağıdaki bağlantıdan ulaşabilirsiniz:
+proje tanıtımı ve canlı simülasyon adımlarını içeren videosuna aşağıdaki bağlantıdan ulaşabilirsiniz:
 
 https://youtu.be/a0M8MwlHv1E?si=mui-1Yym6H8ddZ3p
 
